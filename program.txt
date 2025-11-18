@@ -1,1 +1,2 @@
 testiranje emaila i programa
+ovo radim na test grani vjezbam logovanje
